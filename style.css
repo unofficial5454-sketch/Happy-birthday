@@ -1,0 +1,155 @@
+  :root {
+      --primary: #ff69b4;
+      --bg: #fff0f5;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #ffe4e1);
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://source.unsplash.com/random/1600x900/?couple') center/cover no-repeat;
+      color: white;
+      position: relative;
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    header p {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      padding: 12px 30px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover { transform: scale(1.1); background: #ff1493; }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 50px;
+      color: var(--primary);
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      width: 6px;
+      background: #ff69b4;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+    }
+    .event {
+      padding: 20px 40px;
+      position: relative;
+      width: 50%;
+      margin-bottom: 50px;
+    }
+    .event:nth-child(odd) { left: 0; }
+    .event:nth-child(even) { left: 50%; }
+    .event::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: white;
+      border: 4px solid var(--primary);
+      border-radius: 50%;
+      top: 30px;
+      z-index: 1;
+    }
+    .event:nth-child(odd)::after { right: -10px; }
+    .event:nth-child(even)::after { left: -10px; }
+    .event-content {
+      padding: 20px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Memories Grid */
+    .memories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .memory-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .memory-card:hover { transform: translateY(-10px); }
+    .memory-card img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+    }
+    .memory-card p {
+      padding: 15px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* Message Section */
+    #message {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(255,105,180,0.2);
+      margin: 40px auto;
+      max-width: 700px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #ff69b4;
+      color: white;
+    }
+
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+
+
